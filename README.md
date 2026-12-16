@@ -60,17 +60,17 @@ sfasfadfadfa adgagag
 
 ## Informações sobre o evento
 
-Título da apresentação: **Microservices, Mensageria e Escalabilidade com Kubernetes + KEDA**
+Título da apresentação: **Docker e Kubernetes: dicas e truques para descomplicar sua vida ao trabalhar com containers!**
 
 Evento: **Meetup DOUGBR (DevOps User Group Brazil) + BEES**
 
-Data: **24/11/2026 (terça)**
+Data: **12/09/2026 (sábado)**
 
 Tecnologias e tópicos abordados: **Containers, Microservices, Mensageria, Kubernetes, KEDA, Azure Kubernetes Service, Azure Queue Storage, RabbitMQ, Apache Kafka, Azure Service Bus, Azure Event Hubs, Grafana, Prometheus, Azure Managed Grafana, Azure Managed Prometheus, k9s, Linux, Azure Monitor...**
 
-Número de participantes: **38 pessoas**
+Número de participantes: **48 pessoas**
 
-Link do evento (inscrições): [**Hub Connect Eventos**](https://hubconnecteventos.com.br/evento/meetupdougbees)
+Link do evento (inscrições): [**Eventiza**](https://eventiza.com.br/evento/docker-day-regiao-metropolitana-de-piracicaba)
 
 Divulgação do evento: [**LinkedIn**](https://www.linkedin.com/posts/dougbrazil-no-bees-campinas-sp-um-meetup-ugcPost-7528438582391312384-SyNu/)
 
