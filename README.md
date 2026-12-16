@@ -88,3 +88,5 @@ Deixo aqui meus agradecimentos ao **Levi Leopoldino Alves (DOUGBR)**, ao **Alexa
 ![Público 1](img/renato-milton-15.jpg)
 
 ![Banner](img/banner-dockerday-piracicaba-renatogroffe.jpg)
+
+![Divulgação LinkedIn](img/linkedin-01.png)
