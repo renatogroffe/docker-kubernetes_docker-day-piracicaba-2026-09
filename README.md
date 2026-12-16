@@ -59,7 +59,7 @@ Evento: **DOCKER Day Região Metropolitana de Piracicaba**
 
 Data: **12/09/2026 (sábado)**
 
-Tecnologias e tópicos abordados: **Containers, Microservices, Mensageria, Kubernetes, KEDA, Azure Kubernetes Service, Azure Queue Storage, RabbitMQ, Apache Kafka, Azure Service Bus, Azure Event Hubs, Grafana, Prometheus, Azure Managed Grafana, Azure Managed Prometheus, k9s, Linux, Azure Monitor...**
+Tecnologias e tópicos abordados: **Kubernetes, Docker, Containers, Linux, Azure Kubernetes Service, Grafana, Prometheus, OpenTelemetry, Azure DevOps, KEDA, Visual Studio Code, Microsoft Azure, Azure Managed Grafana, Azure Managed Prometheus, Cybersegurança, Trivy, Ataques de Supply Chain, Segurança, k9s, Kor, OWASP...**
 
 Número de participantes: **48 pessoas**
 
@@ -69,7 +69,7 @@ Divulgação do evento: [**LinkedIn**](https://www.linkedin.com/posts/dougbrazil
 
 O evento no LinkedIn: [**DOUGBR**](https://www.linkedin.com/posts/dougbr-devops-sre-ugcPost-7531692754389655552-Jjsg/) | [**BEES**](https://www.linkedin.com/posts/ontem-o-escrit%C3%B3rio-do-bees-em-campinas-recebeu-ugcPost-7531410327196827648-iCxu/)
 
-Local: **Escritório do BEES - Rodovia Heitor Penteado, 5421 - Bairro das Palmeiras - Campinas/SP - CEP: 13092-543**
+Local: **Parque Tecnológico Piracicaba “Engenheiro Agrônomo Emílio Bruno Germek” - Rua Cezira Giovanoni Moretti, 600 - Jardim Santa Rosa - Piracicaba-SP - CEP: 13414-157**
 
 Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
 
