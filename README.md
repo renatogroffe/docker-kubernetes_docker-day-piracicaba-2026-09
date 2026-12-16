@@ -51,18 +51,11 @@ Exemplo: **https://github.com/renatogroffe/trivy_operator-aks-managed_prometheus
 
 ---
 
-público: 48 pessoas
-
-sfasfadfadfa adgagag
-
-
----
-
 ## Informações sobre o evento
 
 Título da apresentação: **Docker e Kubernetes: dicas e truques para descomplicar sua vida ao trabalhar com containers!**
 
-Evento: **Meetup DOUGBR (DevOps User Group Brazil) + BEES**
+Evento: **DOCKER Day Região Metropolitana de Piracicaba**
 
 Data: **12/09/2026 (sábado)**
 
