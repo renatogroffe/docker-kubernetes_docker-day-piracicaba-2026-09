@@ -73,7 +73,7 @@ Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
 
 Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft MVP)**.
 
-Deixo aqui meus agradecimentos ao **Levi Leopoldino Alves (DOUGBR)**, ao **Alexandre Ballestero (DEVPIRA)**, ao **Fábio Baldin (DEVPIRA)** e demais organizadores  por todo o apoio para que eu participasse como palestrante neste evento.
+Deixo aqui meus agradecimentos ao **Levi Leopoldino Alves (DOUGBR)**, ao **Alexandre Ballestero (DEVPIRA)**, ao **Fábio Baldin (DEVPIRA)** e demais organizadores  por todo o apoio para que participássemos como palestrantes neste evento.
 
 ---
 
