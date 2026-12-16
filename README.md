@@ -65,13 +65,15 @@ Número de participantes: **48 pessoas**
 
 Link do evento (inscrições): [**Eventiza**](https://eventiza.com.br/evento/docker-day-regiao-metropolitana-de-piracicaba)
 
-Divulgação do evento: [**LinkedIn**](https://www.linkedin.com/posts/dougbrazil-no-bees-campinas-sp-um-meetup-ugcPost-7528438582391312384-SyNu/)
+Divulgação do evento: [**Instagram**](https://www.instagram.com/p/Dc_65ZWBVyP/)
 
 O evento no LinkedIn: [**DOUGBR**](https://www.linkedin.com/posts/dougbr-devops-sre-ugcPost-7531692754389655552-Jjsg/) | [**BEES**](https://www.linkedin.com/posts/ontem-o-escrit%C3%B3rio-do-bees-em-campinas-recebeu-ugcPost-7531410327196827648-iCxu/)
 
 Local: **Parque Tecnológico Piracicaba “Engenheiro Agrônomo Emílio Bruno Germek” - Rua Cezira Giovanoni Moretti, 600 - Jardim Santa Rosa - Piracicaba-SP - CEP: 13414-157**
 
 Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
+
+Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft MVP)**.
 
 Deixo aqui meus agradecimentos ao **Levi Leopoldino Alves (DOUGBR)**, ao **Emerson Silva (DOUGBR)**, ao **Inácio Antero (DOUGBR)** e ao **BEES Brasil** por todo o apoio para que eu participasse como palestrante neste evento.
 
