@@ -79,4 +79,8 @@ Deixo aqui meus agradecimentos ao **Levi Leopoldino Alves (DOUGBR)**, ao **Alexa
 
 ![Renato e Milton palestrando 1](img/renato-milton-08.jpg)
 
+![Renato e Milton palestrando 2](img/renato-milton-10.jpg)
+
+![Renato e Milton palestrando 3](img/renato-milton-09.jpg)
+
 ![Público 1](img/renato-milton-15.jpg)
