@@ -76,3 +76,7 @@ Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft
 Deixo aqui meus agradecimentos ao **Levi Leopoldino Alves (DOUGBR)**, ao **Alexandre Ballestero (DEVPIRA)**, ao **Fábio Baldin (DEVPIRA)** e demais organizadores  por todo o apoio para que eu participasse como palestrante neste evento.
 
 ---
+
+![Renato e Milton palestrando 1](img/renato-milton-08.jpg)
+
+![Público 1](img/renato-milton-15.jpg)
